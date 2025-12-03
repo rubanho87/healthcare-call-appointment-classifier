@@ -1,0 +1,16 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+*.log
+
+# Données brutes volumineuses (optionnel : tu peux les exclure du repo)
+data/raw/healthcare_calls/

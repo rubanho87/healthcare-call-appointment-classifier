@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+joblib
+jupyterlab
+openpyxl
